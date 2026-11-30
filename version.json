@@ -1,7 +1,7 @@
 {
-  "minimumVersion": "0.0",
+  "minimumVersion": "2.1",
   "gracePeriodDays": 7,
   "graceStartDate": "",
-  "downloadUrl": "",
-  "updateMessage": "يتوفر تحديث جديد لتطبيق كاشير. لديك 7 أيام للتحديث قبل أن يصبح التحديث إلزامياً."
+  "downloadUrl": "https://github.com/suletensuleiman-droid/mohasibi-updates/raw/refs/heads/main/%D9%83%D8%A7%D8%B4%D9%8A%D8%B1_CASHIER_12.apk",
+  "updateMessage": "يتوفر تحديث جديد لتطبيق كاشير إصدار 2.1. لديك 7 أيام للتحديث قبل أن يصبح التحديث إلزامياً."
 }
